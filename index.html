@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -187,6 +187,143 @@
       animation: modalPop 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
+    /* Smooth Theme Transitions */
+    body, #offerings, #cafe, #ice-cream, #cakes, #about {
+      transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+    }
+
+    /* ===================================================================== */
+    /* DARK MODE OVERRIDES (html.dark)                                       */
+    /* ===================================================================== */
+    html.dark body {
+      background-color: #0D0B0A;
+      color: #F5F5F4;
+    }
+    html.dark #offerings,
+    html.dark #cafe,
+    html.dark #cakes,
+    html.dark #about {
+      background-color: #120F0D;
+      color: #F5F5F4;
+    }
+    html.dark #ice-cream {
+      background: linear-gradient(to bottom, #1A1410, #14100D, #0D0B0A);
+      border-color: rgba(212, 175, 55, 0.2);
+    }
+    /* Headings & text in light sections */
+    html.dark #offerings h2,
+    html.dark #cafe h2,
+    html.dark #cafe h3,
+    html.dark #cafe h4,
+    html.dark #cakes h2,
+    html.dark #cakes h3,
+    html.dark #cakes h4,
+    html.dark #about h2,
+    html.dark #about h3,
+    html.dark #about h5,
+    html.dark #offerings .text-brand-dark,
+    html.dark #cafe .text-brand-dark,
+    html.dark #cakes .text-brand-dark,
+    html.dark #about .text-brand-dark,
+    html.dark #ice-cream .text-amber-950 {
+      color: #F5F5F4;
+    }
+    html.dark #offerings .text-zinc-600,
+    html.dark #cafe .text-zinc-600,
+    html.dark #ice-cream .text-zinc-600,
+    html.dark #cakes .text-zinc-600,
+    html.dark #about .text-zinc-600,
+    html.dark #about .text-zinc-500,
+    html.dark #cafe .text-zinc-500 {
+      color: #A1A1AA;
+    }
+    html.dark #offerings .text-brand-gold-dark,
+    html.dark #cafe .text-brand-gold-dark,
+    html.dark #about .text-brand-gold-dark {
+      color: #F3E5AB;
+    }
+    /* Cards in Dark Mode */
+    html.dark #cafe .bg-brand-cream-card,
+    html.dark #cakes .cake-card,
+    html.dark #about .bg-white,
+    html.dark #ice-cream .bg-white\/90 {
+      background-color: #1B1714 !important;
+      border-color: rgba(212, 175, 55, 0.22) !important;
+      color: #F5F5F4;
+    }
+    html.dark #offerings .bg-gradient-to-br.from-amber-50,
+    html.dark #offerings .bg-gradient-to-br.from-pink-50 {
+      background: linear-gradient(135deg, #211A16 0%, #171311 100%) !important;
+      border-color: rgba(212, 175, 55, 0.25) !important;
+      color: #F5F5F4;
+    }
+    html.dark #offerings .text-amber-950,
+    html.dark #offerings .text-amber-900 {
+      color: #F3E5AB !important;
+    }
+    html.dark #offerings .bg-gradient-to-t.from-amber-50 {
+      --tw-gradient-from: #211A16 var(--tw-gradient-from-position);
+      --tw-gradient-via: rgba(33, 26, 22, 0.35) var(--tw-gradient-via-position);
+    }
+    html.dark #offerings .bg-gradient-to-t.from-pink-100 {
+      --tw-gradient-from: #211A16 var(--tw-gradient-from-position);
+      --tw-gradient-via: rgba(33, 26, 22, 0.35) var(--tw-gradient-via-position);
+    }
+    /* Cake Inquiry Form & Success Modal */
+    html.dark #cake-inquiry-section {
+      background: linear-gradient(135deg, #22161B 0%, #191513 100%) !important;
+      border-color: rgba(244, 143, 177, 0.28) !important;
+    }
+    html.dark #cake-inquiry-section label {
+      color: #E4E4E7;
+    }
+    html.dark #cake-inquiry-section input,
+    html.dark #cake-inquiry-section select,
+    html.dark #cake-inquiry-section textarea {
+      background-color: #0D0B0A;
+      border-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+    }
+    html.dark #cake-inquiry-section .text-zinc-500 {
+      color: #A1A1AA;
+    }
+    html.dark #success-modal > div {
+      background-color: #171412;
+      border-color: rgba(212, 175, 55, 0.3);
+      color: #F5F5F4;
+    }
+    html.dark #success-modal #success-title {
+      color: #F5F5F4;
+    }
+    html.dark #success-modal #success-message {
+      color: #A1A1AA;
+    }
+    /* Dividers & subtle borders in Dark Mode */
+    html.dark #cafe .border-zinc-100,
+    html.dark #about .border-zinc-200 {
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+    html.dark #about .bg-zinc-300 {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+    /* Inactive filter & tab buttons in Dark Mode */
+    html.dark .cake-filter-btn.bg-white,
+    html.dark #tab-bakery-btn.bg-zinc-200,
+    html.dark #tab-beverages-btn.bg-zinc-200,
+    html.dark #venue-tab-interior.bg-zinc-200,
+    html.dark #venue-tab-exterior.bg-zinc-200 {
+      background-color: #26211E;
+      color: #D4D4D8;
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+    html.dark #cafe .bg-amber-100,
+    html.dark #ice-cream .bg-amber-100,
+    html.dark #ice-cream .bg-amber-50 {
+      background-color: rgba(212, 175, 55, 0.15);
+      color: #F3E5AB;
+      border-color: rgba(212, 175, 55, 0.3);
+    }
+
     /* Respect Accessibility Reduced Motion Preference */
     @media (prefers-reduced-motion: reduce) {
       .hero-animate, .hero-float, .text-gold-gradient, .btn-shimmer::after, .whatsapp-pulse, .tab-fade-in, .modal-pop {
@@ -198,6 +335,9 @@
         opacity: 1 !important;
         transform: none !important;
         transition: none !important;
+      }
+      #snow-canvas {
+        display: none !important;
       }
     }
   </style>
@@ -250,6 +390,9 @@
   <!-- Top Scroll Reading Progress Bar -->
   <div id="scroll-progress" class="fixed top-0 left-0 h-[2.5px] w-0 bg-gradient-to-r from-amber-300 via-brand-gold to-amber-500 z-[60] transition-[width] duration-75 ease-out pointer-events-none"></div>
 
+  <!-- Christmas Snowfall Canvas Overlay (Non-intrusive, GPU-light) -->
+  <canvas id="snow-canvas" aria-hidden="true" class="fixed inset-0 w-full h-full pointer-events-none z-[45]"></canvas>
+
   <!-- ========================================================================= -->
   <!-- 1. STICKY NAVBAR -->
   <!-- ========================================================================= -->
@@ -278,20 +421,31 @@
         <a href="#contact" class="hover:text-brand-gold transition-colors py-1">Contact</a>
       </nav>
 
-      <!-- Primary Action CTA -->
-      <div class="hidden sm:flex items-center gap-3">
+      <!-- Right Actions: Theme Toggle + CTA + Mobile Menu -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Light / Dark Mode Toggle Button (PC & Mobile) -->
+        <button id="theme-toggle"
+                type="button"
+                aria-label="Toggle light and dark mode"
+                title="Switch Light / Dark Mode"
+                class="flex items-center justify-center w-9 h-9 rounded-full border border-brand-gold/35 bg-white/5 hover:bg-brand-gold/20 text-brand-gold transition-all active:scale-95">
+          <i id="theme-icon-moon" data-lucide="moon" class="w-4 h-4"></i>
+          <i id="theme-icon-sun" data-lucide="sun" class="w-4 h-4 hidden"></i>
+        </button>
+
+        <!-- Primary Action CTA -->
         <a href="https://wa.me/94777002044?text=Hello%20Amore!%20I%20would%20like%20to%20order%20or%20make%20an%20inquiry." 
            target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-brand-gold hover:from-amber-600 hover:to-amber-500 text-brand-dark px-4 py-2 rounded-full font-semibold text-xs tracking-wider uppercase shadow-md hover:shadow-brand-gold/30 transition-all transform hover:-translate-y-0.5">
+           class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-brand-gold hover:from-amber-600 hover:to-amber-500 text-brand-dark px-4 py-2 rounded-full font-semibold text-xs tracking-wider uppercase shadow-md hover:shadow-brand-gold/30 transition-all transform hover:-translate-y-0.5">
           <i data-lucide="message-circle" class="w-4 h-4"></i>
           <span>Order / Enquire</span>
         </a>
-      </div>
 
-      <!-- Mobile Menu Button -->
-      <button id="mobile-toggle" aria-label="Toggle Navigation Menu" class="lg:hidden text-brand-gold p-1.5 focus:outline-none hover:text-amber-300 transition-colors">
-        <i data-lucide="menu" class="w-6 h-6"></i>
-      </button>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-toggle" aria-label="Toggle Navigation Menu" class="lg:hidden text-brand-gold p-1.5 focus:outline-none hover:text-amber-300 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -2385,6 +2539,136 @@
         url
       );
     }
+
+    // =========================================================================
+    // LIGHT / DARK MODE TOGGLE
+    // =========================================================================
+    (function initThemeToggle() {
+      const themeToggle = document.getElementById('theme-toggle');
+      const moonIcon = document.getElementById('theme-icon-moon');
+      const sunIcon = document.getElementById('theme-icon-sun');
+
+      function applyTheme(isDark) {
+        document.documentElement.classList.toggle('dark', isDark);
+        if (moonIcon && sunIcon) {
+          moonIcon.classList.toggle('hidden', isDark);
+          sunIcon.classList.toggle('hidden', !isDark);
+        }
+      }
+
+      const savedTheme = localStorage.getItem('amore-theme');
+      applyTheme(savedTheme ? savedTheme === 'dark' : true);
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const isDark = !document.documentElement.classList.contains('dark');
+          applyTheme(isDark);
+          localStorage.setItem('amore-theme', isDark ? 'dark' : 'light');
+        });
+      }
+    })();
+
+    // =========================================================================
+    // SMOOTH CHRISTMAS SNOWFALL CANVAS (PC & MOBILE OPTIMIZED)
+    // =========================================================================
+    (function initSnowEffect() {
+      const canvas = document.getElementById('snow-canvas');
+      if (!canvas) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      const ctx = canvas.getContext('2d');
+      let width = 0;
+      let height = 0;
+      let flakes = [];
+      let rafId = null;
+
+      function setupCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const targetCount = width < 768 ? 32 : 60;
+        if (flakes.length === 0) {
+          for (let i = 0; i < targetCount; i++) {
+            flakes.push(createFlake(true));
+          }
+        } else if (flakes.length < targetCount) {
+          while (flakes.length < targetCount) flakes.push(createFlake(true));
+        } else if (flakes.length > targetCount) {
+          flakes.length = targetCount;
+        }
+      }
+
+      function createFlake(randomY) {
+        const radius = Math.random() * 2.4 + 1.2;
+        return {
+          x: Math.random() * width,
+          y: randomY ? Math.random() * height : -10,
+          r: radius,
+          speedY: 0.45 + (radius * 0.28) + Math.random() * 0.35,
+          drift: Math.random() * Math.PI * 2,
+          driftSpeed: 0.008 + Math.random() * 0.012,
+          alpha: 0.35 + Math.random() * 0.45
+        };
+      }
+
+      function renderSnow() {
+        if (document.hidden) {
+          rafId = null;
+          return;
+        }
+
+        ctx.clearRect(0, 0, width, height);
+        const isDark = document.documentElement.classList.contains('dark');
+
+        for (let i = 0; i < flakes.length; i++) {
+          const f = flakes[i];
+          f.y += f.speedY;
+          f.drift += f.driftSpeed;
+          f.x += Math.sin(f.drift) * 0.45;
+
+          if (f.y > height + 10) {
+            flakes[i] = createFlake(false);
+            continue;
+          }
+          if (f.x > width + 10) f.x = -10;
+          if (f.x < -10) f.x = width + 10;
+
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          // Crisp snow-white in dark mode/sections; soft white with subtle shadow tint so it stays visible on cream too
+          ctx.fillStyle = isDark
+            ? `rgba(255, 255, 255, ${f.alpha})`
+            : `rgba(255, 250, 240, ${Math.min(f.alpha + 0.15, 0.9)})`;
+          if (!isDark) {
+            ctx.strokeStyle = `rgba(212, 175, 55, ${f.alpha * 0.35})`;
+            ctx.lineWidth = 0.6;
+            ctx.stroke();
+          }
+          ctx.fill();
+        }
+
+        rafId = requestAnimationFrame(renderSnow);
+      }
+
+      setupCanvas();
+      renderSnow();
+
+      let resizeTimer;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(setupCanvas, 150);
+      }, { passive: true });
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && rafId === null) {
+          renderSnow();
+        }
+      });
+    })();
   </script>
 </body>
 </html>
